@@ -1,0 +1,49 @@
+# Name of your Flutter project
+name: flutter_ai_app
+
+# Short description of your project
+description: "A new Flutter project."
+
+# Prevents accidental upload to pub.dev
+publish_to: 'none'
+
+# Version of the app (version+build)
+version: 1.0.0+1
+
+# Dart SDK version your app requires
+environment:
+  sdk: ^3.9.2
+
+# -----------------------------------
+# DEPENDENCIES: Packages your app needs
+# -----------------------------------
+dependencies:
+  flutter:
+    sdk: flutter   # Use Flutter framework
+
+  http: ^1.1.0     # ✅ HTTP package for API requests
+
+  # (Optional) iOS themed icon pack
+  cupertino_icons: ^1.0.6
+
+# -----------------------------------
+# DEV DEPENDENCIES: Needed only for testing & debugging
+# -----------------------------------
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Recommended lint rules for better code style
+  flutter_lints: ^5.0.0
+
+# -----------------------------------
+# FLUTTER SPECIFIC CONFIG
+# -----------------------------------
+flutter:
+
+  # Allows using Material icons like Icons.home, Icons.add etc.
+  uses-material-design: true
+
+  # Register app assets like images, sounds, etc.
+  assets:
+    - assets/images/logo.png  # ✅ Your app will load this image
